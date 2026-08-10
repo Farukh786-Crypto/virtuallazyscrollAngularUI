@@ -1,0 +1,502 @@
+[
+    {
+        "id": 1,
+        "customerName": "Customer 1",
+        "message": "Peace for everyone ❤️"
+    },
+    {
+        "id": 2,
+        "customerName": "Customer 2",
+        "message": "Love Wins ❤️"
+    },
+    {
+        "id": 3,
+        "customerName": "Customer 3",
+        "message": "Hope For Tomorrow ❤️"
+    },
+    {
+        "id": 4,
+        "customerName": "Customer 4",
+        "message": "Bright days ahead ✨"
+    },
+    {
+        "id": 5,
+        "customerName": "Customer 5",
+        "message": "Keep shining 🌟"
+    },
+    {
+        "id": 6,
+        "customerName": "Customer 6",
+        "message": "Small steps matter 🚀"
+    },
+    {
+        "id": 7,
+        "customerName": "Customer 7",
+        "message": "Grateful for today 🙏"
+    },
+    {
+        "id": 8,
+        "customerName": "Customer 8",
+        "message": "Spread kindness 💛"
+    },
+    {
+        "id": 9,
+        "customerName": "Customer 9",
+        "message": "Dream big 🌈"
+    },
+    {
+        "id": 10,
+        "customerName": "Customer 10",
+        "message": "Every moment counts 🌻"
+    },
+    {
+        "id": 11,
+        "customerName": "Customer 11",
+        "message": "Stay positive 💫"
+    },
+    {
+        "id": 12,
+        "customerName": "Customer 12",
+        "message": "Together we rise 🤝"
+    },
+    {
+        "id": 13,
+        "customerName": "Customer 13",
+        "message": "A fresh start awaits 🌅"
+    },
+    {
+        "id": 14,
+        "customerName": "Customer 14",
+        "message": "Choose joy every day 😊"
+    },
+    {
+        "id": 15,
+        "customerName": "Customer 15",
+        "message": "Hope never fades 🌼"
+    },
+    {
+        "id": 16,
+        "customerName": "Customer 16",
+        "message": "Celebrate progress 🎉"
+    },
+    {
+        "id": 17,
+        "customerName": "Customer 17",
+        "message": "Make room for wonder 🌙"
+    },
+    {
+        "id": 18,
+        "customerName": "Customer 18",
+        "message": "Believe in yourself 💪"
+    },
+    {
+        "id": 19,
+        "customerName": "Customer 19",
+        "message": "Good things are coming 🌞"
+    },
+    {
+        "id": 20,
+        "customerName": "Customer 20",
+        "message": "Let your heart sing 🎶"
+    },
+    {
+        "id": 21,
+        "customerName": "Customer 21",
+        "message": "Build a better tomorrow 🛠️"
+    },
+    {
+        "id": 22,
+        "customerName": "Customer 22",
+        "message": "Kindness changes everything 🌍"
+    },
+    {
+        "id": 23,
+        "customerName": "Customer 23",
+        "message": "Stay curious 💡"
+    },
+    {
+        "id": 24,
+        "customerName": "Customer 24",
+        "message": "Let compassion lead ❤️"
+    },
+    {
+        "id": 25,
+        "customerName": "Customer 25",
+        "message": "Great things grow slowly 🌱"
+    },
+    {
+        "id": 26,
+        "customerName": "Customer 26",
+        "message": "You are enough 🌺"
+    },
+    {
+        "id": 27,
+        "customerName": "Customer 27",
+        "message": "Take a deep breath 🌬️"
+    },
+    {
+        "id": 28,
+        "customerName": "Customer 28",
+        "message": "Share your light 🔦"
+    },
+    {
+        "id": 29,
+        "customerName": "Customer 29",
+        "message": "Find your peaceful place 🍃"
+    },
+    {
+        "id": 30,
+        "customerName": "Customer 30",
+        "message": "Create your own sunshine ☀️"
+    },
+    {
+        "id": 31,
+        "customerName": "Customer 31",
+        "message": "Tomorrow looks bright 🌤️"
+    },
+    {
+        "id": 32,
+        "customerName": "Customer 32",
+        "message": "Keep going, you are closer 🧭"
+    },
+    {
+        "id": 33,
+        "customerName": "Customer 33",
+        "message": "Be brave and gentle 🕊️"
+    },
+    {
+        "id": 34,
+        "customerName": "Customer 34",
+        "message": "Let your hopes bloom 🌷"
+    },
+    {
+        "id": 35,
+        "customerName": "Customer 35",
+        "message": "Joy is a choice 😊"
+    },
+    {
+        "id": 36,
+        "customerName": "Customer 36",
+        "message": "One day at a time 🌿"
+    },
+    {
+        "id": 37,
+        "customerName": "Customer 37",
+        "message": "Your voice matters 🗣️"
+    },
+    {
+        "id": 38,
+        "customerName": "Customer 38",
+        "message": "Rising with purpose ✨"
+    },
+    {
+        "id": 39,
+        "customerName": "Customer 39",
+        "message": "Look for the good 🌈"
+    },
+    {
+        "id": 40,
+        "customerName": "Customer 40",
+        "message": "Stay grounded 🌍"
+    },
+    {
+        "id": 41,
+        "customerName": "Customer 41",
+        "message": "A little hope goes a long way 🌼"
+    },
+    {
+        "id": 42,
+        "customerName": "Customer 42",
+        "message": "Keep faith in tomorrow 🌤️"
+    },
+    {
+        "id": 43,
+        "customerName": "Customer 43",
+        "message": "Open your heart to possibility 💖"
+    },
+    {
+        "id": 44,
+        "customerName": "Customer 44",
+        "message": "You inspire others 🌟"
+    },
+    {
+        "id": 45,
+        "customerName": "Customer 45",
+        "message": "Always make time for joy 🎈"
+    },
+    {
+        "id": 46,
+        "customerName": "Customer 46",
+        "message": "There is beauty in progress 🌸"
+    },
+    {
+        "id": 47,
+        "customerName": "Customer 47",
+        "message": "Trust the journey 🛤️"
+    },
+    {
+        "id": 48,
+        "customerName": "Customer 48",
+        "message": "Be the calm in the storm 🌧️"
+    },
+    {
+        "id": 49,
+        "customerName": "Customer 49",
+        "message": "Your kindness is noticed 💗"
+    },
+    {
+        "id": 50,
+        "customerName": "Customer 50",
+        "message": "Let gratitude lead 🙌"
+    },
+    {
+        "id": 51,
+        "customerName": "Customer 51",
+        "message": "Make your mark ✍️"
+    },
+    {
+        "id": 52,
+        "customerName": "Customer 52",
+        "message": "Rise and shine 🌞"
+    },
+    {
+        "id": 53,
+        "customerName": "Customer 53",
+        "message": "Chase calm, not chaos 🌿"
+    },
+    {
+        "id": 54,
+        "customerName": "Customer 54",
+        "message": "A new chapter begins 📖"
+    },
+    {
+        "id": 55,
+        "customerName": "Customer 55",
+        "message": "Let your smile speak 💬"
+    },
+    {
+        "id": 56,
+        "customerName": "Customer 56",
+        "message": "Stay hopeful and strong 💛"
+    },
+    {
+        "id": 57,
+        "customerName": "Customer 57",
+        "message": "Celebrate the little wins 🏅"
+    },
+    {
+        "id": 58,
+        "customerName": "Customer 58",
+        "message": "A warm hello and a big smile 😊"
+    },
+    {
+        "id": 59,
+        "customerName": "Customer 59",
+        "message": "Your future is bright 🚀"
+    },
+    {
+        "id": 60,
+        "customerName": "Customer 60",
+        "message": "Keep your heart open 🫶"
+    },
+    {
+        "id": 61,
+        "customerName": "Customer 61",
+        "message": "Every day is a gift 🎁"
+    },
+    {
+        "id": 62,
+        "customerName": "Customer 62",
+        "message": "Follow your own rhythm 🎵"
+    },
+    {
+        "id": 63,
+        "customerName": "Customer 63",
+        "message": "We are stronger together 🤗"
+    },
+    {
+        "id": 64,
+        "customerName": "Customer 64",
+        "message": "Keep the spark alive 🔥"
+    },
+    {
+        "id": 65,
+        "customerName": "Customer 65",
+        "message": "Your effort matters ⭐"
+    },
+    {
+        "id": 66,
+        "customerName": "Customer 66",
+        "message": "Let today be gentle 🌼"
+    },
+    {
+        "id": 67,
+        "customerName": "Customer 67",
+        "message": "Stay inspired ✨"
+    },
+    {
+        "id": 68,
+        "customerName": "Customer 68",
+        "message": "Find your favorite moment 🌺"
+    },
+    {
+        "id": 69,
+        "customerName": "Customer 69",
+        "message": "The best is yet to come 🌈"
+    },
+    {
+        "id": 70,
+        "customerName": "Customer 70",
+        "message": "Be proud of yourself 🦋"
+    },
+    {
+        "id": 71,
+        "customerName": "Customer 71",
+        "message": "Little by little, it grows 🌱"
+    },
+    {
+        "id": 72,
+        "customerName": "Customer 72",
+        "message": "Bring calm to the room 🕯️"
+    },
+    {
+        "id": 73,
+        "customerName": "Customer 73",
+        "message": "You are doing great 🌻"
+    },
+    {
+        "id": 74,
+        "customerName": "Customer 74",
+        "message": "Keep your standards high 🎯"
+    },
+    {
+        "id": 75,
+        "customerName": "Customer 75",
+        "message": "Every small act matters 🌍"
+    },
+    {
+        "id": 76,
+        "customerName": "Customer 76",
+        "message": "Hold on to hope 🌤️"
+    },
+    {
+        "id": 77,
+        "customerName": "Customer 77",
+        "message": "Your story is unfolding 📚"
+    },
+    {
+        "id": 78,
+        "customerName": "Customer 78",
+        "message": "Choose peace over pressure 🕊️"
+    },
+    {
+        "id": 79,
+        "customerName": "Customer 79",
+        "message": "Stand tall with confidence 🌟"
+    },
+    {
+        "id": 80,
+        "customerName": "Customer 80",
+        "message": "Enjoy the little things 🍀"
+    },
+    {
+        "id": 81,
+        "customerName": "Customer 81",
+        "message": "Let your light shine brightly 💡"
+    },
+    {
+        "id": 82,
+        "customerName": "Customer 82",
+        "message": "Keep moving forward 👣"
+    },
+    {
+        "id": 83,
+        "customerName": "Customer 83",
+        "message": "Your kindness inspires me 🌈"
+    },
+    {
+        "id": 84,
+        "customerName": "Customer 84",
+        "message": "A fresh breeze is coming 🍃"
+    },
+    {
+        "id": 85,
+        "customerName": "Customer 85",
+        "message": "Stay curious and brave 🧡"
+    },
+    {
+        "id": 86,
+        "customerName": "Customer 86",
+        "message": "Dreams are worth chasing 🌠"
+    },
+    {
+        "id": 87,
+        "customerName": "Customer 87",
+        "message": "Let your heart be light 🌤️"
+    },
+    {
+        "id": 88,
+        "customerName": "Customer 88",
+        "message": "Embrace the day ahead ☁️"
+    },
+    {
+        "id": 89,
+        "customerName": "Customer 89",
+        "message": "Create a ripple of kindness 🌊"
+    },
+    {
+        "id": 90,
+        "customerName": "Customer 90",
+        "message": "You make a difference 💫"
+    },
+    {
+        "id": 91,
+        "customerName": "Customer 91",
+        "message": "Grow through what you go through 🌿"
+    },
+    {
+        "id": 92,
+        "customerName": "Customer 92",
+        "message": "Trust the process 🪴"
+    },
+    {
+        "id": 93,
+        "customerName": "Customer 93",
+        "message": "Live with purpose 🎯"
+    },
+    {
+        "id": 94,
+        "customerName": "Customer 94",
+        "message": "Be thankful for today 🌞"
+    },
+    {
+        "id": 95,
+        "customerName": "Customer 95",
+        "message": "Your smile brightens the room 😊"
+    },
+    {
+        "id": 96,
+        "customerName": "Customer 96",
+        "message": "Keep believing in magic ✨"
+    },
+    {
+        "id": 97,
+        "customerName": "Customer 97",
+        "message": "Peace begins with you 🕊️"
+    },
+    {
+        "id": 98,
+        "customerName": "Customer 98",
+        "message": "Let your spirit soar 🪽"
+    },
+    {
+        "id": 99,
+        "customerName": "Customer 99",
+        "message": "Stay kind and strong 💖"
+    },
+    {
+        "id": 100,
+        "customerName": "Customer 100",
+        "message": "The best is still ahead 🌟"
+    }
+]
