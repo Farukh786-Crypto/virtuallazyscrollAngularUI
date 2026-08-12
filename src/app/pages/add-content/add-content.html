@@ -1,11 +1,70 @@
-Display Name
+<div class="container">
+    <form [formGroup]="addForm" (ngSubmit)="onSubmit()">
+        <!-- Display Name -->
+        <div class="mb-3">
+            <label class="form-label">Display Name</label>
+            <input type="text" class="form-control" formControlName="displayName" placeholder="Enter Display name">
 
-Country
+            @if (addForm.controls.displayName.touched && addForm.controls.displayName.invalid)
+            {
+            <div class="text-danger">
+                Display Name is Required
+            </div>
+            }
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Country</label>
+            <input type="text" class="form-control" formControlName="country" placeholder="Enter City here">
 
-Conflict Zone
+            @if(addForm.controls.country.touched && addForm.controls.country.invalid)
+            {
+            <div class="text-danger">
+                Country is Required
+            </div>
+            }
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Conflict Zone</label>
+            <input type="text" class="form-control" formControlName="conflictZone"
+                placeholder="Enter conflictZone here">
 
-Message
+            @if(addForm.controls.conflictZone.touched && addForm.controls.conflictZone.invalid)
+            {
+            <div class="text-danger">
+                conflictZone is Required
+            </div>
+            }
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="5" formControlName="message"
+                placeholder="Enter your message"></textarea>
+            @if (addForm.controls.message.touched && addForm.controls.message.invalid) {
+            @if(addForm.controls.message.hasError('required')){
+            <div class="text-danger">
+                Message is required.
+            </div>
+            }
+            @if(addForm.controls.message.hasError('minlength'))
+            {
+            <div class="text-danger">
+                Message must be at least 3 characters
+            </div>
+            }
 
-Consent Checkbox
-
-Submit
+            }
+        </div>
+        <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="consent" formControlName="consent">
+            <label class="form-check-label" for="consent">I agree to the terms and consent to submit the
+                message.</label>
+            @if(addForm.controls.consent.touched && addForm.controls.consent.invalid)
+            {
+            <div class="text-danger">
+                Consent is Required.
+            </div>
+            }
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>

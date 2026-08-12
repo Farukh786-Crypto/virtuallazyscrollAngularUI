@@ -1,14 +1,14 @@
-<!-- {{postData() | json}} -->
-<!-- <div>
+{{postData() | json}}
+<div>
     @for (item of postData(); track item.id) {
-    <li>{{item.id}}</li>
-    <li>{{item.customerName}}</li>
+    <li>{{item?.id}}</li>
+    <li>{{item.displayName}}</li>
     <li>{{item.message}}</li>
     <br>
     }
-</div> -->
+</div>
 <p-scroller [items]="postData()" [itemSize]="50" [lazy]="true" [showLoader]="true" [loading]="loading" [delay]="250"
-    (onLazyLoad)="loadPosts($event)" [style]="{
+    [style]="{
     width: '100%',
     height: '400px'
   }">
@@ -16,7 +16,7 @@
         <div style="height: 50px">
             {{ item?.id }}
             -
-            {{ item?.customerName }}
+            {{ item?.displayName }}
             -
             {{ item?.message }}
         </div>

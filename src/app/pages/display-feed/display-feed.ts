@@ -4,6 +4,7 @@ import { Postadd } from '../../services/postadd';
 import { Post } from '../../models/post';
 import { TableModule } from 'primeng/table';
 import { ScrollerModule } from 'primeng/scroller';
+import { SignalR } from '../../services/signal-r';
 
 
 @Component({
@@ -15,85 +16,51 @@ import { ScrollerModule } from 'primeng/scroller';
 export class DisplayFeed implements OnInit {
 
   private getPost = inject(Postadd);
-  public postData = signal<(Post | undefined)[]>(
-    Array.from({ length: 100 })
-  );
+  private signalRServide = inject(SignalR);
+
+
+  public response: any;
+  public postData = signal<Post[]>([]);
   readonly totalRecords = signal(100);
   public loading = false;
 
-  ngOnInit(): void {
-    this.passDataToLiveFeed();
+  async ngOnInit(): Promise<void> {
+
+    await this.listenPost();
+
   }
 
-  loadPosts(event: any): void {
-    console.log('Lazy event', event);
-    const first = event.first ?? 0;
-    const last = event.last ?? 0;
+  async listenPost(): Promise<void> {
 
-    const rows = last - first;
-    console.log('Lazy Load', first, rows);
+    const storedPosts: Post[] = JSON.parse(localStorage.getItem('livePosts') || '[]');
+    console.log('stored spost in localstorage', storedPosts);
 
-    this.getApprovedPosts(first, rows);
+    // show old and live post
+    this.postData.set(storedPosts);
+    // 3. Start SignalR
+    await this.signalRServide.startConnection();
+    // 4. Listen for future posts
+    this.signalRServide.listenForNewPost((post: Post) => {
+      debugger
+      console.log('Live Post', post);
+      // Add new post to UI
+      this.postData.update(posts => [post, ...posts]);
+    });
   }
 
-  getApprovedPosts(first: any, rows: any) {
-    debugger
-    if (this.loading) {
-      return;
-    }
-    this.loading = true;
-    this.getPost.getApprovedPosts(first, rows).subscribe({
+
+  getFunction() {
+    this.getPost.getFunctionUrl().subscribe({
       next: (response: any) => {
         if (response) {
-          console.log('Approved posts:', response);
-          this.postData.update(posts => {
-
-            const updatedPosts = [...posts];
-
-            response.data.forEach((post: Post, index: number) => {
-
-              updatedPosts[first + index] = post;
-
-            });
-
-            return updatedPosts;
-          });
-          //this.postData.set(response.data);
-          this.totalRecords.set(response.totalRecords);
+          this.response = JSON.stringify(response);
         }
       },
-      error: (error) => {
-        console.error('Error fetching approved posts:', error);
-        this.loading = false;
+      error: (err: any) => {
+        console.error(err);
       },
       complete: () => {
-        console.log('Completed fetching approved posts.');
-        this.loading = false;
-      }
-    })
-  }
 
-  passDataToLiveFeed() {
-    // pass data to the service for live feed
-    let count = 101;
-
-    setInterval(() => {
-
-      const newPost: Post = {
-        id: count++,
-        customerName: 'Sarah',
-        message: 'Stand Together ❤️'
-      };
-
-      this.getPost.sendLiveFeed(newPost);
-
-    }, 100000);
-
-
-    // Listen for live posts and update the postData signal
-    this.getPost.liveFeed$.subscribe({
-      next: (newPost: Post) => {
-        this.postData.update(posts => [newPost, ...posts]);
       }
     })
   }

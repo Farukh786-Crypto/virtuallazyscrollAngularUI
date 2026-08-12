@@ -1,5 +1,13 @@
 export interface Post {
     id: number;
-    customerName: string;
+    displayName: string;
     message: string;
+}
+
+export interface addPost {
+    displayName: string;
+    country: string;
+    conflictZone: string;
+    message: string;
+    consent: string;
 }
